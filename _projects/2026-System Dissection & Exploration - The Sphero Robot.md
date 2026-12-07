@@ -43,6 +43,10 @@ Working off of this, the state space model can be written as:
 
 The transfer function of the motor’s output speed to its input voltage can be found by:
 
+![Taking the Laplacian]({{ "/assets/images/Sphero_Laplacian.png" | relative_url }})
+
+
+
 
 
 
