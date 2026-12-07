@@ -6,6 +6,8 @@ technologies: [Mechanical Dissection, Motor Encoders, Block Diagrams, System Mod
 image: /assets/images/Sphero_Robot.png
 ---
 
+<br><br>
+
 The Fast and Sphereous
 
 Topic of Interest: Sphero Robot
