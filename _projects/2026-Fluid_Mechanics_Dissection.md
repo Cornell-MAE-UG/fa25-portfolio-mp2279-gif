@@ -19,7 +19,7 @@ Our Teardown Video can be accessed here:
 
 Our Fluid Mechanical Dissection Video can be accessed here:
 
-<iframe src="https://drive.google.com/drive/folders/1U1ZjFTn1Au_hI4gtBIBT5682gll9cxdo?dmr=1&ec=wgc-drive-globalnav-goto/preview" width="100%" height="560" style="border:none;"></iframe>
+<iframe src="https://drive.google.com/file/d/1raOI4nQTHLiCGOQptaPJbusEgwo_Bst6/preview" width="100%" height="560" style="border:none;"></iframe>
 
 The division of labor is as follows:
 
