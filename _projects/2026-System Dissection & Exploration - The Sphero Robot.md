@@ -12,8 +12,6 @@ Topic of Interest: Sphero Robot
 
 <br><br><br><br><br><br><br><br>
 
-Updated
-
 Abstract:
 
 This project focuses on the Sphero robot – a small robot inside a spherical polycarbonate shell. It is sold for children’s STEM kits to encourage exploration of programming and robotics. A Sphero robot uses a variety of sensors to track motion and orientation. Sphero robots use an IMU (Inertial Measurement Unit) that includes an accelerometer and gyroscope, as well as motor encoders. Some also use IR sensors, light sensors, magnetometers (compass) and color sensors. This portfolio entry will focus specifically on exploring the Sphero's motors and motor encoders.
