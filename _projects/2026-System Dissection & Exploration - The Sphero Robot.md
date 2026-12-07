@@ -6,11 +6,13 @@ technologies: [Mechanical Dissection, Motor Encoders, Block Diagrams, System Mod
 image: /assets/images/Sphero_Robot.png
 ---
 
-Updated part 2
+Updated
 
 The Fast and Sphereous
 
 Topic of Interest: Sphero Robot
+
+<br><br><br><br><br><br>
 
 Abstract:
 
@@ -24,7 +26,7 @@ Motor Encoder Dissection:
 
 ![Labeled Image of the Motor and Encoder]({{ "/assets/images/Motor_Encoder_Sphero.png" | relative_url }}){: .inline-image-l}  
 
-![PCB Wiring]({{ "/assets/images/Sphero PCB Wiring.png" | relative_url }}){: .inline-image-l}<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+![PCB Wiring]({{ "/assets/images/Sphero PCB Wiring.png" | relative_url }}){: .inline-image-l}<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 Motor Encoder Analysis:
 
@@ -36,13 +38,13 @@ Motor Analysis:
 
 The Sphero uses two motors in its design, both of which are labeled “STANDARD MOTOR FP130-KT/14225/DVSMHND46310 RoHS,” which are brush motors with permanent magnets (see https://manuals.plus/ae/1005005030965544). William Palm III’s “System Dynamics, 4th Edition” textbook uses the following model to describe an armature-controlled DC motor with a permanent magnet, which can be used as the starting point for analyzing the motors present on the Sphero.
 
-![Palm Model]({{ "/assets/images/Palm_Sphero.png" | relative_url }}){: .inline-image-l}<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+![Palm Model]({{ "/assets/images/Palm_Sphero.png" | relative_url }}){: .inline-image-l}<br><br><br><br><br><br><br><br><br><br><br>
 
 Working off of this, the state space model can be written as:
 
-![State Space Model]({{ "/assets/images/StateSpaceSphero.png" | relative_url }}){: .inline-image-l}<br><br><br><br><br><br><br><br><br>
+![State Space Model]({{ "/assets/images/StateSpaceSphero.png" | relative_url }}){: .inline-image-l}<br><br><br><br>
 
 The transfer function of the motor’s output speed to its input voltage can be found by:
 
 ![Taking the Laplacian]({{ "/assets/images/Sphero_Laplacian.png" | relative_url }}){: .inline-image-l}  
-![Taking the Laplacian]({{ "/assets/images/Sphero_Transfer_Function.png" | relative_url }}){: .inline-image-l}<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+![Taking the Laplacian]({{ "/assets/images/Sphero_Transfer_Function.png" | relative_url }}){: .inline-image-l}<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
