@@ -40,7 +40,7 @@ Motor Analysis:
 
 
 
-coming soon!
+coming soon so stay tuned!
 
 
 
