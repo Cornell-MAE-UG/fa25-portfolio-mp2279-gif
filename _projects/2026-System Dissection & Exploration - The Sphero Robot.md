@@ -7,6 +7,7 @@ image: /assets/images/Sphero_Robot.png
 ---
 
 The Fast and Sphereous
+
 Topic of Interest: Sphero Robot
 
 Abstract:
