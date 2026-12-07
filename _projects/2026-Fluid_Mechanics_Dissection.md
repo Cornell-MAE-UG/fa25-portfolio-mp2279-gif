@@ -25,11 +25,7 @@ Michelle: Performed dissection on 11/19, 11/23, and 12/01. Described the flow of
 
 Madeline: Performed dissection on 11/17, 11/23, and 12/01. Explained mass conservation and the Bernoulli principle as part of the Fluid Mechanical Dissection Video. Provided labeled diagrams of system components and created animations for both videos. Edited the mass conservation and Bernoulli section of the Fluid Mechanical Dissection Video in addition to the 11/17 segment of the Teardown Video.
 
-Anthony: Performed dissection on 11/17 and 12/01.
-
-
-
-TBC...
+Anthony: Performed dissection on 11/17 and 12/01. Explained the purpose and necessity of the carburetor, provided a general overview of how it works, and detailed its interactions with other components of the lawnmower system as part of the Fluid Mechanical Dissection Video. Edited this segment of the Fluid Mechanical Dissection Video.
 
 Hillary: Performed dissection on 11/19 and 12/01. Explained the concept of separation within a fluid flow and relates it to the design of the Venturi. Provided diagrams and editing for the separation segment of the Fluid Mechanical Dissection Video.
 
