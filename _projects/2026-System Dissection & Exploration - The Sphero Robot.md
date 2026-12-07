@@ -21,7 +21,7 @@ Motor Encoder Dissection:
 
 ![Labeled Image of the Motor and Encoder]({{ "/assets/images/Motor_Encoder_Sphero.png" | relative_url }}){: .inline-image-l}
 
-![PCB Wiring]({{ "/assets/images/Motor_Encoder_Sphero.png" | relative_url }}){: .inline-image-l}
+![PCB Wiring]({{ "/assets/images/Sphero PCB Wiring.png" | relative_url }}){: .inline-image-l}
 
 Motor Encoder Analysis:
 
