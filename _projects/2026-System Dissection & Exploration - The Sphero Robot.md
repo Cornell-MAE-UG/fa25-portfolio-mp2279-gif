@@ -12,7 +12,7 @@ The Fast and Sphereous
 
 Topic of Interest: Sphero Robot
 
-<br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>
 
 Abstract:
 
