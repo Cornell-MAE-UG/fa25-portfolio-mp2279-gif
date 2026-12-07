@@ -39,7 +39,11 @@ The Sphero uses two motors in its design, both of which are labeled “STANDARD 
 
 Working off of this, the state space model can be written as:
 
+![State Space Model]({{ "/assets/images/StateSpaceSphero.png" | relative_url }})
+
 The transfer function of the motor’s output speed to its input voltage can be found by:
+
+
 
 
 
