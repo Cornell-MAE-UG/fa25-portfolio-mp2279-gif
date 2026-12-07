@@ -15,12 +15,9 @@ We are taking apart the Poulan Pro 550e Lawnmower, specifically focusing on diss
 
 Our Fluid Mechanical Dissection Teardown Video can be accessed here:
 
-<iframe src="https://drive.google.com/file/d/1CD_sN4yuILWkJi2p-EIpODEl8ULX1avP/view?embed=1" width="100%" height="560" style="border:none;"></iframe>
+<iframe src="https://drive.google.com/file/d/1CD_sN4yuILWkJi2p-EIpODEl8ULX1avP/preview" width="100%" height="560" style="border:none;"></iframe>
 
 Our Fluid Mechanical Dissection Concept Video can be accessed here:
-
-UPDATE CHECKER
-
 
 The division of labor is as follows:
 
