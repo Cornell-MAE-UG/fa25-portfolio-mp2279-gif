@@ -20,16 +20,17 @@ The assembly contains two motors, which each have a motor encoder consisting of 
 
 Motor Encoder Dissection:
 
-![Labeled Image of the Motor and Encoder]({{ "/assets/images/Motor_Encoder_Sphero.png" | relative_url }}){: .inline-image-l}
+![Labeled Image of the Motor and Encoder]({{ "/assets/images/Motor_Encoder_Sphero.png" | relative_url }}){: .inline-image-l}  
 
-![PCB Wiring]({{ "/assets/images/Sphero PCB Wiring.png" | relative_url }}){: .inline-image-l}
+![PCB Wiring]({{ "/assets/images/Sphero PCB Wiring.png" | relative_url }}){: .inline-image-l}  
+
 
 
 
 
 Motor Encoder Analysis:
 
-![Block Diagram]({{ "/assets/images/Sphero Block Diagram.png" | relative_url }}){: .inline-image-l}
+![Block Diagram]({{ "/assets/images/Sphero Block Diagram.png" | relative_url }}){: .inline-image-l}  
 
 
 
