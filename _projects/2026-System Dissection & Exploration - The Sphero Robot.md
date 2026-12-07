@@ -34,7 +34,7 @@ Motor Analysis:
 
 The Sphero uses two motors in its design, both of which are labeled “STANDARD MOTOR FP130-KT/14225/DVSMHND46310 RoHS,” which are brush motors with permanent magnets (see https://manuals.plus/ae/1005005030965544). William Palm III’s “System Dynamics, 4th Edition” textbook uses the following model to describe an armature-controlled DC motor with a permanent magnet, which can be used as the starting point for analyzing the motors present on the Sphero.
 
-
+![Palm Model]({{ "/assets/images/Palm_Sphero.png" | relative_url }})
 
 Working off of this, the state space model can be written as:
 
