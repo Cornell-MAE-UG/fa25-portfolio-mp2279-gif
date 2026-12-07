@@ -3,7 +3,7 @@ layout: project
 title: "System Dissection & Exploration - The Sphero Robot"
 description: Class Project, System Dynamics
 technologies: [Mechanical Dissection, Motor Encoders, Block Diagrams, System Modeling, State Space Models, Transfer Functions]
-image: /assets/images/Sphero_Robot.HEIC
+image: /assets/images/Sphero_Robot.png
 ---
 
 The Fast and Sphereous
