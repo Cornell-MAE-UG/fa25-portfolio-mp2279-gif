@@ -21,12 +21,15 @@ The assembly contains two motors, which each have a motor encoder consisting of 
 Motor Encoder Dissection:
 
 ![Labeled Image of the Motor and Encoder]({{ "/assets/images/Motor_Encoder_Sphero.png" | relative_url }})
+<img src="/assets/images/Motor_Encoder_Sphero.png" width="100%" alt="Labeled Image of the Motor and Encoder">
 
 ![PCB Wiring]({{ "/assets/images/Sphero PCB Wiring.png" | relative_url }})
+<img src="/assets/images/Sphero%20PCB%20Wiring.png" width="100%" alt="PCB Wiring">
 
 Motor Encoder Analysis:
 
 ![Block Diagram]({{ "/assets/images/Sphero Block Diagram.png" | relative_url }})
+<img src="/assets/images/Sphero%20Block%20Diagram.png" width="100%" alt="Block Diagram">
 
 A user-defined reference value R(s) representing either the desired position/rotation [] or the desired velocity [ddt] of the motor is compared to the motor’s actual position or velocity, providing an error E(s) that influences the controller output U(s). In this block diagram, the controller block represents both the inner workings of the microcontroller and the motor driver, with output U(s) representing the PWM voltage signals sent to the encoder-motor system (M+ and M- on the encoder PCB). Y(s) represents the motor encoder’s outputs (OUT1 and OUT2 on the encoder PCB), which are sent back to the main circuit board, where they are converted into values representing the motor’s actual position and velocity, which are used to determine E(s).
 
