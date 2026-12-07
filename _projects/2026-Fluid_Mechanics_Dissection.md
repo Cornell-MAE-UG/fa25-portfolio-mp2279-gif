@@ -22,7 +22,11 @@ Our Fluid Mechanical Dissection Concept Video can be accessed here:
 The division of labor is as follows:
 
 Michelle:
+
 Madeline:
+
 Anthony:
+
 Hillary: 
+
 Adam:
