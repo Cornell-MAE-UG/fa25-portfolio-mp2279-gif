@@ -19,6 +19,8 @@ Our Fluid Mechanical Dissection Teardown Video can be accessed here:
 
 Our Fluid Mechanical Dissection Concept Video can be accessed here:
 
+UPDATE CHECKER
+
 
 The division of labor is as follows:
 
