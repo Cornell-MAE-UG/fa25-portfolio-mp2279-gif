@@ -19,6 +19,8 @@ Our Teardown Video can be accessed here:
 
 Our Fluid Mechanical Dissection Video can be accessed here:
 
+<iframe src="https://drive.google.com/drive/folders/1U1ZjFTn1Au_hI4gtBIBT5682gll9cxdo?dmr=1&ec=wgc-drive-globalnav-goto/preview" width="100%" height="560" style="border:none;"></iframe>
+
 The division of labor is as follows:
 
 Michelle: Performed dissection on 11/19, 11/23, and 12/01. Described the flow of air and fuel through the carburetor and described the purpose of each of the four valves as part of the Fluid Mechanical Dissection Video. Provided labeled diagrams of system components and their inner workings for both videos. Edited the valve section of the Fluid Mechanical Dissection Video in addition to the introduction, 11/19, 11/23, and 12/01 segments of the Teardown Video.
