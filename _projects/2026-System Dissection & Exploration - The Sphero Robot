@@ -1,13 +1,13 @@
 ---
 layout: project
-title: "System Dissection & Exploration: The Sphero Robot"
+title: "System Dissection & Exploration - The Sphero Robot"
 description: Class Project, System Dynamics
 technologies: [Mechanical Dissection, Motor Encoders, Block Diagrams, System Modeling, State Space Models, Transfer Functions]
 image: /assets/images/Sphero_Robot.HEIC
 ---
 
-Title: The Fast and Sphereous
-Topic of Interest: Dissection - Sphero Robot
+The Fast and Sphereous
+Dissection of the Sphero Robot
 
 Abstract:
 This project focuses on the Sphero robot – is a small robot inside a spherical polycarbonate shell. It is sold for children’s STEM kits to encourage exploration of programming and robotics. 
