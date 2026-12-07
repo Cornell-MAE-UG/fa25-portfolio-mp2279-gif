@@ -33,4 +33,4 @@ TBC...
 
 Hillary: Performed dissection on 11/19 and 12/01. Explained the concept of separation within a fluid flow and relates it to the design of the Venturi. Provided diagrams and editing for the separation segment of the Fluid Mechanical Dissection Video.
 
-Adam: Performed dissection on 11/17 and 12/01. Covers modeling assumptions made when analyzing the carburetor and provides calculations for the intake air flow rate, mean throat speed, Mach number, and Reynold's number for the Fluid Mechanical Dissection Video in addition to editing that segment.
+Adam: Performed dissection on 11/17 and 12/01. Covered modeling assumptions made when analyzing the carburetor and provided calculations for the intake air flow rate, mean throat speed, Mach number, and Reynold's number for the Fluid Mechanical Dissection Video. Edited the aforementioned segment.
