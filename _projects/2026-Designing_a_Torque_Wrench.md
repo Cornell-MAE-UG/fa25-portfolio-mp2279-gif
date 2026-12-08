@@ -52,7 +52,9 @@ accordion:
 
   - title: CAD Model of Design
     content: |
-          Below are images of the CAD model of my design done using Fusion360. My final handle dimensions had a lever arm of 26 inches (with an overall length of 26.713 in in to account for the length on the other side of the drive), a width of 0.6 inches, and a thickness of 0.25 inches. While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). The drive itself had filleted corners of the specified 0.05 in radius, while the base of the drive was filleted with a 0.1 in radius so as to reduce stress concentrations at the handle.
+          Below are images of the CAD model of my design done using Fusion360. My final handle dimensions had a lever arm of 26 inches (with an overall length of 26.713 in in to account for the length on the other side of the drive), a width of 0.6 inches, and a thickness of 0.25 inches. The drive itself had filleted corners of the specified 0.05 in radius, while the base of the drive was filleted with a 0.1 in radius so as to reduce stress concentrations at the handle.
+
+          While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). Since I needed to keep moment of inertia I relatively low in order to meet the deflection criteria, I kept the thickness low to keep the width at its desired valve and prevent the handle length from getting too long (in general, I wanted it to be a few feet maximum so that it is possible to use the design). Using these values, I wrote a helper code script (see helper code tab) to get an idea of the material properties I would need to achieve the design and used a layered search on Granta to select the material that met all the criteria.
     images:
       - path: "/assets/images/Torque_Wrench_1.png"
         alt: "CAD"
