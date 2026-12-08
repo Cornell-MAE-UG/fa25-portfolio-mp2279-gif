@@ -68,6 +68,9 @@ accordion:
       - path: "/assets/images/Torque_Wrench_6.png"
         alt: "CAD"
         class: "project-image"
+      - path: "/assets/images/Torque_Wrench_7.png"
+        alt: "CAD"
+        class: "project-image"
 
   - title: FEM Analysis Results
     content: |
