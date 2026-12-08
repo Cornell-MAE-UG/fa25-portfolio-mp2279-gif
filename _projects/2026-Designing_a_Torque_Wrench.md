@@ -23,7 +23,19 @@ accordion:
         In addition, I am enforcing another criterion (beyond the assignment) that the material must not be brittle (i.e. it must be relatively ductile) due to safety concerns regarding brittle failure, which can be sudden, unprecedented, and potentially cause injury to the user.
   - title: Hand Calculation Python Code
     content: |
-        Coming soon!
+    images:
+      - path: "/assets/images/MATERIALS_CODE_1.png"
+        alt: "Code"
+        class: "project-image"
+      - path: "/assets/images/MATERIALS_CODE_2.png"
+        alt: "Code"
+        class: "project-image"
+      - path: "/assets/images/MATERIALS_CODE_3.png"
+        alt: "Code"
+        class: "project-image"
+      - path: "/assets/images/MATERIALS_CODE_4.png"
+        alt: "Code"
+        class: "project-image"
 
   - title: Hand Calculation Inputs and Results
     content: |
