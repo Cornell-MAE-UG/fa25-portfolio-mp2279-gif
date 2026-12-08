@@ -23,6 +23,8 @@ accordion:
         In addition, I am enforcing another criterion (beyond the assignment) that the material must not be brittle (i.e. it must be relatively ductile) due to safety concerns regarding brittle failure, which can be sudden, unprecedented, and potentially cause injury to the user.
   - title: Python Code for Analytical Calculations
     content: |
+        The following code uses given design dimensions and material properties in order to calculate the load point deflection, maximum normal stress, safety factor for strength, safety factor for crack growth, and safety factor for fatigue. These values are then compared to the relevant design criteria as listed above, with a PASS/FAIL result printed alongside the calculated values.
+
     images:
       - path: "/assets/images/MATERIALS_CODE_1.png"
         alt: "Code"
@@ -39,6 +41,7 @@ accordion:
 
   - title: Analytical Calculations Inputs and Results
     content: |
+          Here are my final code inputs (sourced from the Granta platform) and outputs that I use in my final design. Ultimately, I chose normalized Carbon Steel AISI 1144 for my design material due to its high ultimate tensile strength, fatigue strength, and fracture toughness. The material also met the recyclability and machineability requirements, and it had an acceptable corrosive resistance. My code outputs show that the deflection and safety factor criteria were all met by my design, with a load point deflection of 1.001 inches. The design's weight was calculated to be 1.11 pounds, with a cost of $0.65.
     images:
       - path: "/assets/images/Torque_Wrench_Inputs.png"
         alt: "Code Inputs"
@@ -49,6 +52,7 @@ accordion:
 
   - title: CAD Model of Design
     content: |
+          Below are images of the CAD model of my design. My final handle dimensions had a length of 26 inches, a width of 0.6 inches, and a thickness of 0.25 inches. While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). The drive itself had filleted corners of the specified 0.05 in radius, while the base of the drive was filleted with a 0.1 in radius so as to reduce the amount of stress that would occur at the (previously) sharp corners that attached the drive to the handle.
     images:
       - path: "/assets/images/Torque_Wrench_1.png"
         alt: "CAD"
