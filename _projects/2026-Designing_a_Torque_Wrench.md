@@ -79,6 +79,17 @@ accordion:
   - title: FEM Analysis Results
     content: |
         Coming soon!
+
+        
+    images:
+      - path: "/assets/images/TorqueWrench_FEMDeform1.png"
+        alt: "FEM"
+        class: "project-image"
+      - path: "/assets/images/TorqueWrench_FEMDeform2.png"
+        alt: "FEM"
+        class: "project-image"
+
+    
   - title: Summary of Results (5.1.1 and 5.1.2)
     content: |
         Coming soon!
