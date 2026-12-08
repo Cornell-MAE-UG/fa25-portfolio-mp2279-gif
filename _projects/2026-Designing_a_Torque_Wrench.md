@@ -52,7 +52,7 @@ accordion:
 
   - title: CAD Model of Design
     content: |
-          Below are images of the CAD model of my design. My final handle dimensions had a length of 26 inches, a width of 0.6 inches, and a thickness of 0.25 inches. While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). The drive itself had filleted corners of the specified 0.05 in radius, while the base of the drive was filleted with a 0.1 in radius so as to reduce the amount of stress that would occur at the (previously) sharp corners that attached the drive to the handle.
+          Below are images of the CAD model of my design. My final handle dimensions had a length of 26 inches, a width of 0.6 inches, and a thickness of 0.25 inches. While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). The drive itself had filleted corners of the specified 0.05 in radius, while the base of the drive was filleted with a 0.1 in radius so as to reduce stress concentrations at the handle.
     images:
       - path: "/assets/images/Torque_Wrench_1.png"
         alt: "CAD"
