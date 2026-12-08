@@ -49,7 +49,26 @@ accordion:
 
   - title: CAD Model of Design
     content: |
-        Coming soon!
+    images:
+      - path: "/assets/images/Torque_Wrench_1.png"
+        alt: "CAD"
+        class: "project-image"
+      - path: "/assets/images/Torque_Wrench_2.png"
+        alt: "CAD"
+        class: "project-image"
+      - path: "/assets/images/Torque_Wrench_3.png"
+        alt: "CAD"
+        class: "project-image"
+      - path: "/assets/images/Torque_Wrench_4.png"
+        alt: "CAD"
+        class: "project-image"
+      - path: "/assets/images/Torque_Wrench_5.png"
+        alt: "CAD"
+        class: "project-image"
+      - path: "/assets/images/Torque_Wrench_6.png"
+        alt: "CAD"
+        class: "project-image"
+
   - title: FEM Analysis Results
     content: |
         Coming soon!
