@@ -80,12 +80,23 @@ accordion:
         Coming soon!
   - title: Reflection
     content: |
-        Coming soon! 
+        1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?
 
+        I would want to take into consideration user comfort when handling the torque wrench by rounding out the edges of the design handle (so there are no sharp corners) and adding in a well-secured handle cover that is made of softer material (that still provides enough friction for a good user grip on the handle) so that the user's hands do not get injured while using the tool. The handle could also be redesigned to be shaped into something more natural for a human hand to hold at the end of the handle so that the user is encouraged to maximize the lever arm and is comfortable when gripping the end of the handle. I would also like to account for the application of the torque wrench, specifically regarding the environment that it would be used in to see if there would be any kind of size constraint that would limit the dimensions of the design. Additionally, I would want to make the design as easy to manufacture as possible to keep selling costs down (to make the product more accessible), and this can be done by picking dimension sizes that match a standard machining stock size (for example, the handle thickness). I would also want to pick a material that is in abundant supply (to keep production going) and preferably local (to keep transportation of the raw material costs down).
     
-    
+        2. What additional information, knowledge, and skills would you need to acquire to fully design, cost, and manufacture such a torque wrench?
 
+        In order to fully be able to design a torque wrench, I would first need to get hands-on experience using one so as to get a feel for what applications/scenarios it is used for. This would help me be able to design the tool so that it is convenient and comfortable for the user to work with. I would also need feedback from people who use torque wrenches on a daily basis to see what they would want in the tool. Additionally, I would need to learn more about how markets and economics work as well as how to operate a business in general. I would need to learn a whole lot more about manufacturing as well to figure out what manufacturing techniques could be used to form the torque wrench geometry.
 
+        3. How would you go about aquiring the requisite knowledge and skills and where might you find needed information.
+
+        I would go about finding needed information by buying a bunch of torque wrenches that already exist on the market and test them out, seeing what works well and what doesn't in each of the designs. I would also want to survey people of professions that use a torque wrench frequently and get their input as to what will make their work easier. Additionally, I would take classes on business, economics, and marketing to gain a better understanding of how to run a business that makes products and is able to sell them for a profit. I would also want to take classes that go into manufacturing and learn about how products can be created to see what the best potential manufacturing technique is to form a whole production of torque wrenches.
+
+        4. Why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+
+        I think that lifelong learning is essential for engineers because engineering is about innovation and creativity. We continuously come up with new ideas and keep on iterating on designs to make them better and better, which requires some out of the box thinking beyond what we've learned in school. Research progresses over time, and there are new frameworks, new models, new software that have been developed since a few decades ago, and the best solution to a problem may not necessarily be one that has been done before.
+
+        I envision myself continuously learning throughout my career, especially since I am interested in robotics research (which is a relatively new field). My undergrad will give me a background in mechanical engineering, and I hope to do a master's program to continue my education and get more in-depth with topics related to robotics. At work, I hope to learn by doing: testing out new ideas, seeing where they succeeded/failed, and improving upon them as time goes on.
 
 
 ---
