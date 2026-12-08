@@ -23,7 +23,7 @@ accordion:
         In addition, I am enforcing another criterion (beyond the assignment) that the material must not be brittle (i.e. it must be relatively ductile) due to safety concerns regarding brittle failure, which can be sudden, unprecedented, and potentially cause injury to the user.
   - title: Python Code for Analytical Calculations
     content: |
-        The following code uses input design dimensions and material properties in order to calculate the load point deflection, maximum normal stress, safety factor for strength, safety factor for crack growth, and safety factor for fatigue. These values are then compared to the relevant design criteria as listed above, with a PASS/FAIL result printed alongside the calculated values.
+        The following Python code (written on Spyder) uses input design dimensions and material properties in order to calculate the load point deflection, maximum normal stress, safety factor for strength, safety factor for crack growth, and safety factor for fatigue. These values are then compared to the relevant design criteria as listed above, with a PASS/FAIL result printed alongside the calculated values.
 
     images:
       - path: "/assets/images/MATERIALS_CODE_1.png"
@@ -52,7 +52,7 @@ accordion:
 
   - title: CAD Model of Design
     content: |
-          Below are images of the CAD model of my design. My final handle dimensions had a lever arm of 26 inches (with an overall length of 26.713 in in to account for the length on the other side of the drive), a width of 0.6 inches, and a thickness of 0.25 inches. While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). The drive itself had filleted corners of the specified 0.05 in radius, while the base of the drive was filleted with a 0.1 in radius so as to reduce stress concentrations at the handle.
+          Below are images of the CAD model of my design done using Fusion360. My final handle dimensions had a lever arm of 26 inches (with an overall length of 26.713 in in to account for the length on the other side of the drive), a width of 0.6 inches, and a thickness of 0.25 inches. While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). The drive itself had filleted corners of the specified 0.05 in radius, while the base of the drive was filleted with a 0.1 in radius so as to reduce stress concentrations at the handle.
     images:
       - path: "/assets/images/Torque_Wrench_1.png"
         alt: "CAD"
@@ -78,9 +78,8 @@ accordion:
 
   - title: FEM Analysis Results
     content: |
-        Coming soon!
+        Below are screenshots of my FEM Analysis done using Ansys. The maximum deflection seen in the design is 1.0514 in with a maximum normal stress in the handle (neglecting the stress concentrations at the drive) of 39.501 ksi. Manually overwriting these values in my code shows that all deflection and safety factor criteria are still met when using the FEM results.
 
-        
     images:
       - path: "/assets/images/TorqueWrench_FEMDeform1.png"
         alt: "FEM"
@@ -96,6 +95,9 @@ accordion:
         class: "project-image"
       - path: "/assets/images/TorqueWrench_FEMStress3.png"
         alt: "FEM"
+        class: "project-image"
+      - path: "/assets/images/TorqueWrench_FEMCheck.png"
+        alt: "Check Results"
         class: "project-image"
      
   - title: Summary of Results (5.1.1 and 5.1.2)
