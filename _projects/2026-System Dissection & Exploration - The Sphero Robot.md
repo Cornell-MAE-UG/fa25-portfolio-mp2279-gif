@@ -20,7 +20,7 @@ This project focuses on the Sphero robot – a small robot inside a spherical po
 
 Overview:
 
-The assembly contains two motors, which each have a motor encoder consisting of a small printed circuit board (PCB) with two fixed magnetic sensors (labeled U1 and U2) and a magnet securely connected to the shaft. As the motor spins, the magnet will rotate with the shaft, and the magnetic sensors are able to detect the changing magnetic field and convert it to a digital signal that is output by the PCB (labeled OUT1 and OUT2 for each sensor) to the main circuit board. The main circuit board uses these to determine rotor position, velocity, and direction before comparing to their respective reference values. The main circuit board then outputs pulse width modulation (PWM) signals to the encoder PCB (M+ and M-), which are sent to the motor, controlling its speed and direction.
+The Sphero robot assembly contains two motors, which each have a motor encoder consisting of a small printed circuit board (PCB) with two fixed magnetic sensors (labeled U1 and U2) and a magnet securely connected to the shaft. As the motor spins, the magnet will rotate with the shaft, and the magnetic sensors are able to detect the changing magnetic field and convert it to a digital signal that is output by the PCB (labeled OUT1 and OUT2 for each sensor) to the main circuit board. The main circuit board uses these to determine rotor position, velocity, and direction before comparing to their respective reference values. The main circuit board then outputs pulse width modulation (PWM) signals to the encoder PCB (M+ and M-), which are sent to the motor, controlling its speed and direction.
 
 Motor Encoder Dissection:
 
