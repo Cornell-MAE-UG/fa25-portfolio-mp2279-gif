@@ -130,6 +130,26 @@ accordion:
   - title: Summary of Design (5.2.1)
     content: |
         Coming soon!
+    images:
+      - path: "/assets/images/TorqueWrench_Sum_1.png"
+        alt: "SUMMARY"
+        class: "project-image"
+      - path: "/assets/images/TorqueWrench_Sum_2.png"
+        alt: "SUMMARY"
+        class: "project-image"
+      - path: "/assets/images/TorqueWrench_Sum_3.png"
+        alt: "SUMMARY"
+        class: "project-image"
+      - path: "/assets/images/TorqueWrench_Sum_4.png"
+        alt: "SUMMARY"
+        class: "project-image"
+      - path: "/assets/images/TorqueWrench_Sum_5.png"
+        alt: "SUMMARY"
+        class: "project-image"
+      - path: "/assets/images/TorqueWrench_Sum_6.png"
+        alt: "SUMMARY"
+        class: "project-image"
+
   - title: Reflection (5.2.2)
     content: |
         1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?
