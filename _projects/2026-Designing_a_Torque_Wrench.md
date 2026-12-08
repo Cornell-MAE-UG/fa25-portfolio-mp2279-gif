@@ -164,31 +164,31 @@ accordion:
 
         RESULTS:
 
-      CONSIDERING MATERIAL: CARBON STEEL, AISI 1144, normalized
-      TESTING: LENGTH 26.0 in, WIDTH 0.6 in, THICKNESS 0.25 in
-      --------------------------------------------------------
-      --------------------------------------------------------
-      load point deflection = 1.001 in
-      CRITERIA: PASSED
-      max normal stress = 40.00 ksi
-      --------------------------------------------------------
-      --------------------------------------------------------
-      safety factor for strength = 2.42
-      CRITERIA: PASSED
-      safety factor for crack growth = 3.72
-      CRITERIA: PASSED
-      safety factor for fatigue = 1.70
-      CRITERIA: PASSED
-      --------------------------------------------------------
-      --------------------------------------------------------
-      weight = 1.11 lb
-      material cost = 0.65 USD
-      Recyclable, yes
-      Resistance to fresh water corrosion, acceptable
-      Machinability rating, good
-      --------------------------------------------------------
-      --------------------------------------------------------
-      CRITICAL CRITERIA PASSED: POTENTIALLY VIABLE
+        CONSIDERING MATERIAL: CARBON STEEL, AISI 1144, normalized
+        TESTING: LENGTH 26.0 in, WIDTH 0.6 in, THICKNESS 0.25 in
+        --------------------------------------------------------
+        --------------------------------------------------------
+        load point deflection = 1.001 in
+        CRITERIA: PASSED
+        max normal stress = 40.00 ksi
+        --------------------------------------------------------
+        --------------------------------------------------------
+        safety factor for strength = 2.42
+        CRITERIA: PASSED
+        safety factor for crack growth = 3.72
+        CRITERIA: PASSED
+        safety factor for fatigue = 1.70
+        CRITERIA: PASSED
+        --------------------------------------------------------
+        --------------------------------------------------------
+        weight = 1.11 lb
+        material cost = 0.65 USD
+        Recyclable, yes
+        Resistance to fresh water corrosion, acceptable
+        Machinability rating, good
+        --------------------------------------------------------
+        --------------------------------------------------------
+        CRITICAL CRITERIA PASSED: POTENTIALLY VIABLE
 
   - title: CAD Model of Design
     content: |
