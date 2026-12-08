@@ -41,7 +41,7 @@ accordion:
 
   - title: Analytical Calculations Inputs and Results
     content: |
-          Here are my final code inputs (sourced from the Granta platform) and outputs. Ultimately, I chose normalized Carbon Steel AISI 1144 for my design material due to its high ultimate tensile strength, fatigue strength, and fracture toughness. The material also met the recyclability and machineability requirements, and it had an acceptable corrosive resistance. My code outputs show that the deflection and safety factor criteria were all met by my design, with a load point deflection of 1.001 inches. The design's weight was calculated to be 1.11 pounds, with a cost of $0.65.
+          Here are my final code inputs (sourced from the Granta platform) and outputs. Ultimately, I chose normalized Carbon Steel AISI 1144 for my design material due to its high ultimate tensile strength, fatigue strength, and fracture toughness. The material also met the recyclability and machineability requirements, and it had an acceptable corrosive resistance. My code outputs show that the deflection and safety factor criteria were all met by my design, with a load point deflection of 1.001 inches and a maximum normal stress of 40 ksi. The design's weight was calculated to be 1.11 pounds, with a cost of $0.65.
     images:
       - path: "/assets/images/Torque_Wrench_Inputs.png"
         alt: "Code Inputs"
