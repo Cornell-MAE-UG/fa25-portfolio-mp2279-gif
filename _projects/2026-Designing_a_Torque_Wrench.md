@@ -78,7 +78,7 @@ accordion:
 
   - title: FEM Analysis Results
     content: |
-        Below are screenshots of my FEM Analysis done using Ansys. The maximum deflection seen in the design is 1.0514 in with a maximum normal stress in the handle (neglecting the stress concentrations at the drive) of 39.501 ksi. Manually overwriting these values in my code shows that all deflection and safety factor criteria are still met when using the FEM results.
+        Below are screenshots of my FEM Analysis done using Ansys. The maximum deflection seen in the design is 1.0514 in with a maximum normal stress in the handle of 39.501 ksi (neglecting the stress concentrations at the drive). Manually overwriting these values in my code shows that all deflection and safety factor criteria are still met when using the FEM results in the calculations.
 
     images:
       - path: "/assets/images/TorqueWrench_FEMDeform1.png"
