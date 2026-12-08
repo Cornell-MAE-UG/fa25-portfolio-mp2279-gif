@@ -21,7 +21,7 @@ accordion:
         - The material must be corrosion resistant.
 
         In addition, I am enforcing another criterion (beyond the assignment) that the material must not be brittle (i.e. it must be relatively ductile) due to safety concerns regarding brittle failure, which can be sudden, unprecedented, and potentially cause injury to the user.
-  - title: Hand Calculation Python Code
+  - title: Python Code for Analytical Calculations
     content: |
     images:
       - path: "/assets/images/MATERIALS_CODE_1.png"
@@ -37,7 +37,7 @@ accordion:
         alt: "Code"
         class: "project-image"
 
-  - title: Hand Calculation Inputs and Results
+  - title: Analytical Calculations Inputs and Results
     content: |
     images:
       - path: "/assets/images/Torque_Wrench_Inputs.png"
