@@ -8,6 +8,7 @@ image: /assets/images/TorqueWrench_FEMStress2.png
 accordion:
   - title: Design Criteria
     content: |
+        Updated!
         In this assignment, I will be designing a non-ratcheting horizontally-indicating torque wrench with a 3/8 in drive that is rated for 600 in-lbf. The design criteria that must be met are as follows:
         - The wrench must sustain a fully reversed torque of plus/minus 600 in-lbf for 10^5 cycles.
         - The wrench must deflect at least 1 in when 600 in-lbf is applied.
