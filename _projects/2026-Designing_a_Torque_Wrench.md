@@ -129,7 +129,6 @@ accordion:
     
   - title: Summary of Design (5.2.1)
     content: |
-        Coming soon!
     images:
       - path: "/assets/images/TorqueWrench_Sum_1.png"
         alt: "SUMMARY"
