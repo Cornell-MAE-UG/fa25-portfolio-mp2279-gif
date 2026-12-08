@@ -32,7 +32,7 @@ Motor Encoder Analysis:
 
 ![Block Diagram]({{ "/assets/images/Sphero Block Diagram.png" | relative_url }}){: .inline-image-l}<br><br><br><br>
 
-A user-defined reference value R(s) representing either the desired position/rotation [theta] or the desired velocity [dthetadt] of the motor is compared to the motor’s actual position or velocity, providing an error E(s) that influences the controller output U(s). In this block diagram, the controller block represents both the inner workings of the microcontroller and the motor driver, with output U(s) representing the PWM voltage signals sent to the encoder-motor system (M+ and M- on the encoder PCB). Y(s) represents the motor encoder’s outputs (OUT1 and OUT2 on the encoder PCB), which are sent back to the main circuit board, where they are converted into values representing the motor’s actual position and velocity, which are used to determine E(s).
+A user-defined reference value R(s) representing either the desired position/rotation [theta] or the desired velocity [dtheta/dt] of the motor is compared to the motor’s actual position or velocity, providing an error E(s) that influences the controller output U(s). In this block diagram, the controller block represents both the inner workings of the microcontroller and the motor driver, with output U(s) representing the PWM voltage signals sent to the encoder-motor system (M+ and M- on the encoder PCB). Y(s) represents the motor encoder’s outputs (OUT1 and OUT2 on the encoder PCB), which are sent back to the main circuit board, where they are converted into values representing the motor’s actual position and velocity, which are used to determine E(s).
 
 Motor Analysis:
 
