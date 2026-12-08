@@ -38,11 +38,11 @@ accordion:
       - path: "/assets/images/MATERIALS_CODE_4.png"
         alt: "Code"
         class: "project-image"
-  - title: Python Helper Code & Material Selection
+  - title: Python Helper Code & Material Selection Process
     content: |
         The following Python code (written on Spyder) uses the input design dimensions and the required deflection and factor of safety values in order to calculate the necessary material properties (maximum E, minimum strength and toughness).
 
-        While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). Since I needed to keep moment of inertia I relatively low in order to meet the deflection criteria, I kept the thickness low to keep the width at its desired valve and prevent the handle length from getting too long (in general, I wanted it to be a few feet maximum so that it is possible to use the design). Using these values, I wrote the helper code script to get an idea of the material properties I would need to achieve the design and used a layered search on Granta to select the material that met all the criteria.
+        While designing, I made sure that the width was at least 0.6 inches in order to accommodate the 3/8-inch drive that would be attached (and filleted). Since I needed to keep moment of inertia I relatively low in order to meet the deflection criteria, I kept the thickness low to keep the width at its desired valve and prevent the handle length from getting too long (in general, I wanted it to be a few feet at maximum so that it is possible to actually use the design). Using these values, I wrote the helper code script to get an idea of the material properties I would need to achieve the design and used a layered search on Granta to select the material that met all the criteria.
 
     images:
       - path: "/assets/images/MATERIALS_CODE_HELPER.png"
