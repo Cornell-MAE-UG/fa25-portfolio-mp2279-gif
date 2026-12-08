@@ -79,10 +79,13 @@ accordion:
   - title: FEM Analysis Results
     content: |
         Coming soon!
-  - title: Summary of Results
+  - title: Summary of Results (5.1.1 and 5.1.2)
     content: |
         Coming soon!
-  - title: Reflection
+  - title: Summary of Design (5.2.1)
+    content: |
+        Coming soon!
+  - title: Reflection (5.2.2)
     content: |
         1. What other environmental, economic, safety, or aesthetic factors would you consider in a design that you were going to manufacture and sell?
 
